@@ -13,6 +13,7 @@
   <a href="app/build.gradle.kts"><img src="https://img.shields.io/badge/Android-11%2B-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=white" alt="Android 11 or newer"></a>
   <img src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?style=flat-square&amp;logo=jetpackcompose&amp;logoColor=white" alt="Jetpack Compose and Material 3">
   <img src="https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Written in Kotlin">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-C77B3F?style=flat-square" alt="License: MIT"></a>
 </p>
 
 <p align="center">
@@ -96,4 +97,12 @@ Only for the changelog and update check, which reads the public release list on 
 
 ## Contributing
 
-Bug reports, translations, accessibility improvements and code contributions are welcome. Open an issue to report a bug or suggest a feature, or send a pull request.
+Bug reports, translations, accessibility improvements, documentation, and code contributions are welcome.
+
+- Read the [contribution guide](.github/CONTRIBUTING.md) before submitting a pull request.
+- Use the [issue templates](https://github.com/lechixy/Resiscik/issues/new/choose) to report a bug or suggest a feature.
+- Follow the [Code of Conduct](.github/CODE_OF_CONDUCT.md) when participating in the project.
+
+## License
+
+Resiscik is free and open source software released under the [MIT License](LICENSE). The software is provided without warranty; see the license for its full terms. Dependencies remain subject to their own licenses.

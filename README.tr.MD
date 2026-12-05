@@ -13,6 +13,7 @@
   <a href="app/build.gradle.kts"><img src="https://img.shields.io/badge/Android-11%2B-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=white" alt="Android 11 veya üstü"></a>
   <img src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?style=flat-square&amp;logo=jetpackcompose&amp;logoColor=white" alt="Jetpack Compose ve Material 3">
   <img src="https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin ile yazıldı">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Lisans-MIT-C77B3F?style=flat-square" alt="Lisans: MIT"></a>
 </p>
 
 <p align="center">
@@ -96,4 +97,12 @@ Yalnızca değişiklik günlüğü ve güncelleme denetimi için; bunlar GitHub'
 
 ## Katkıda bulunma
 
-Hata bildirimleri, çeviriler, erişilebilirlik iyileştirmeleri ve kod katkıları memnuniyetle karşılanır. Bir hata bildirmek ya da özellik önermek için issue aç veya pull request gönder.
+Hata bildirimleri, özellik önerileri, çeviriler, erişilebilirlik iyileştirmeleri, belge ve kod katkıları memnuniyetle karşılanır.
+
+- Pull request açmadan önce [katkı rehberini](.github/CONTRIBUTING.md) okuyun.
+- Hata bildirmek veya özellik önermek için [issue şablonlarını](https://github.com/lechixy/Resiscik/issues/new/choose) kullanın.
+- Projeye katılırken [davranış kurallarına](.github/CODE_OF_CONDUCT.md) uyun.
+
+## Lisans
+
+Resiscik, [MIT Lisansı](LICENSE) ile yayınlanan özgür ve açık kaynaklı bir yazılımdır. Yazılım hiçbir garanti olmadan sunulur; tüm koşullar için lisansa bakın. Bağımlılıklar kendi lisanslarına tabidir.
