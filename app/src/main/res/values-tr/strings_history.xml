@@ -1,0 +1,16 @@
+<resources>
+    <string name="history">Geçmiş</string>
+    <string name="history_most_used">En çok kullanılanlar</string>
+    <string name="history_recent">Son bakılanlar</string>
+    <string name="history_remove">Geçmişten kaldır</string>
+    <string name="history_clear">Geçmişi temizle</string>
+    <string name="history_clear_message">Kaydedilen tüm değerler ve kullanım sayıları silinecek.</string>
+    <string name="history_clear_confirm">Temizle</string>
+    <string name="history_empty_title">Henüz geçmiş yok</string>
+    <string name="history_empty_message">Baktığın değerler burada görünür, en çok kullandıkların ayrı bir listede toplanır.</string>
+    <string name="history_just_now">Az önce</string>
+    <plurals name="history_times_used">
+        <item quantity="one">%1$d kez kullanıldı</item>
+        <item quantity="other">%1$d kez kullanıldı</item>
+    </plurals>
+</resources>

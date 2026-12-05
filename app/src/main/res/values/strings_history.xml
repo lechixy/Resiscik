@@ -1,0 +1,16 @@
+<resources>
+    <string name="history">History</string>
+    <string name="history_most_used">Most used</string>
+    <string name="history_recent">Recent</string>
+    <string name="history_remove">Remove from history</string>
+    <string name="history_clear">Clear history</string>
+    <string name="history_clear_message">All saved values and usage counts will be removed.</string>
+    <string name="history_clear_confirm">Clear</string>
+    <string name="history_empty_title">No history yet</string>
+    <string name="history_empty_message">Values you look up show up here, and the ones you use most get their own list.</string>
+    <string name="history_just_now">Just now</string>
+    <plurals name="history_times_used">
+        <item quantity="one">Used %1$d time</item>
+        <item quantity="other">Used %1$d times</item>
+    </plurals>
+</resources>

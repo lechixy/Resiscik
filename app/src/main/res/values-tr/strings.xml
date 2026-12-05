@@ -1,0 +1,20 @@
+<resources>
+    <string name="settings">Ayarlar</string>
+    <string name="reset">Sıfırla</string>
+    <string name="cancel">İptal</string>
+    <string name="navigation_back">Geri</string>
+    <string name="about">Hakkında</string>
+    <string name="color_black">Siyah</string>
+    <string name="color_brown">Kahverengi</string>
+    <string name="color_red">Kırmızı</string>
+    <string name="color_orange">Turuncu</string>
+    <string name="color_yellow">Sarı</string>
+    <string name="color_green">Yeşil</string>
+    <string name="color_blue">Mavi</string>
+    <string name="color_violet">Mor</string>
+    <string name="color_grey">Gri</string>
+    <string name="color_white">Beyaz</string>
+    <string name="color_gold">Altın</string>
+    <string name="color_silver">Gümüş</string>
+    <string name="color_none">Yok</string>
+</resources>

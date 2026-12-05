@@ -1,0 +1,20 @@
+<resources>
+    <string name="resistor_description">Direnç bantları: %1$s</string>
+    <string name="band_digit">%1$d. basamak</string>
+    <string name="band_multiplier">Çarpan</string>
+    <string name="band_tolerance">Tolerans</string>
+    <string name="band_tempco">Sıcaklık katsayısı</string>
+    <string name="tap_band_hint">Rengini değiştirmek için dirençteki ya da aşağıdaki bir banda dokun</string>
+    <string name="band_count">Bant sayısı</string>
+    <string name="bands_n">%1$d bant</string>
+    <string name="value">Değer</string>
+    <string name="resistance">Direnç</string>
+    <string name="colors">Renkler</string>
+    <string name="common_values">Sık kullanılan değerler</string>
+    <string name="range">Aralık: %1$s – %2$s</string>
+    <string name="input_hint">4k7, 2,2M veya 4R7 de yazabilirsin</string>
+    <string name="input_rounded">Bantlara sığması için %1$s değerine yuvarlandı</string>
+    <string name="input_invalid">Geçerli bir değer değil</string>
+    <string name="input_too_small">Çok küçük – en düşük 0,01 Ω</string>
+    <string name="input_too_large">Renk bantları için çok büyük</string>
+</resources>

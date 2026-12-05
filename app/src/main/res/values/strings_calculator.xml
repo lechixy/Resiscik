@@ -1,0 +1,20 @@
+<resources>
+    <string name="resistor_description">Resistor with bands: %1$s</string>
+    <string name="band_digit">Digit %1$d</string>
+    <string name="band_multiplier">Multiplier</string>
+    <string name="band_tolerance">Tolerance</string>
+    <string name="band_tempco">Temperature coefficient</string>
+    <string name="tap_band_hint">Tap a band on the resistor or below to change its color</string>
+    <string name="band_count">Band count</string>
+    <string name="bands_n">%1$d bands</string>
+    <string name="value">Value</string>
+    <string name="resistance">Resistance</string>
+    <string name="colors">Colors</string>
+    <string name="common_values">Common values</string>
+    <string name="range">Range: %1$s – %2$s</string>
+    <string name="input_hint">You can also type 4k7, 2.2M or 4R7</string>
+    <string name="input_rounded">Rounded to %1$s to fit the bands</string>
+    <string name="input_invalid">Not a valid value</string>
+    <string name="input_too_small">Too small – the lowest is 0.01 Ω</string>
+    <string name="input_too_large">Too large for color bands</string>
+</resources>
