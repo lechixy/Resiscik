@@ -14,11 +14,13 @@
   <img src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?style=flat-square&amp;logo=jetpackcompose&amp;logoColor=white" alt="Jetpack Compose and Material 3">
   <img src="https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Written in Kotlin">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-C77B3F?style=flat-square" alt="License: MIT"></a>
+  <a href="https://github.com/lechixy/Resiscik/releases"><img src="https://img.shields.io/github/downloads/lechixy/Resiscik/total?style=flat-square" alt="GitHub downloads"></a>
 </p>
 
 <p align="center">
   <a href="#features">Features</a> •
   <a href="#screenshots">Screenshots</a> •
+  <a href="#how-to-install">Download</a> •
   <a href="#build-from-source">Build</a> •
   <a href="#faq">FAQ</a>
 </p>
@@ -52,9 +54,39 @@ Reading a resistor usually means jumping between websites, each with a different
   </tr>
 </table>
 
-## Build from source
+## How to install
 
 **Requires Android 11 (API 30) or newer.** Package ID: `com.lechixy.resiscik`.
+
+<p align="center">
+  <a href="https://github.com/lechixy/Resiscik/releases"><img src="https://img.shields.io/badge/Download-GitHub-181717?style=for-the-badge&amp;logo=github" alt="Download from GitHub Releases"></a>
+  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.lechixy.resiscik%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Flechixy%2FResiscik%22%2C%22author%22%3A%22lechixy%22%2C%22name%22%3A%22Resiscik%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22_release%5C%5C%5C%5C.apk%24%5C%22%7D%22%7D"><img src="https://img.shields.io/badge/Add%20to-Obtainium-079AA6?style=for-the-badge" alt="Add Resiscik to Obtainium"></a>
+</p>
+
+| Source | Installation |
+| --- | --- |
+| [GitHub Releases](https://github.com/lechixy/Resiscik/releases) | Download the APK from a published release and install it manually. |
+| [Obtainium](#install-and-update-with-obtainium) | Install release APKs from GitHub and track updates with Obtainium. |
+
+### Install and update with Obtainium
+
+1. Install [Obtainium](https://obtainium.imranr.dev/) on your Android device.
+2. Tap the **Add to Obtainium** badge above and confirm the import. The configuration tracks stable GitHub releases and picks the release APK.
+3. Install Resiscik through Obtainium and use it to check for future updates.
+
+To add it manually, paste `https://github.com/lechixy/Resiscik` into Obtainium's **Add App** screen. Set the APK filename filter (regular expression) to `_release\.apk$` and leave prereleases disabled. Enable prereleases only if you want test versions.
+
+Obtainium downloads the same APK as GitHub Releases. No separate store listing is required; see the [Obtainium deep-link documentation](https://wiki.obtainium.imranr.dev/deep_links/).
+
+### Install the APK from GitHub
+
+1. Open [Releases](https://github.com/lechixy/Resiscik/releases) and read the release notes.
+2. Download `resiscik_<version>_release.apk`. Resiscik has no native code, so the same APK works on every device.
+3. Open the file and allow installs from that source if Android asks.
+
+Resiscik also tells you in the app when a newer release is on GitHub.
+
+## Build from source
 
 Open the project in Android Studio, let Gradle sync, and run the `app` configuration. Or build a debug APK:
 

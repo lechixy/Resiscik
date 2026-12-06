@@ -14,11 +14,13 @@
   <img src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?style=flat-square&amp;logo=jetpackcompose&amp;logoColor=white" alt="Jetpack Compose ve Material 3">
   <img src="https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin ile yazıldı">
   <a href="LICENSE"><img src="https://img.shields.io/badge/Lisans-MIT-C77B3F?style=flat-square" alt="Lisans: MIT"></a>
+  <a href="https://github.com/lechixy/Resiscik/releases"><img src="https://img.shields.io/github/downloads/lechixy/Resiscik/total?style=flat-square" alt="GitHub indirmeleri"></a>
 </p>
 
 <p align="center">
   <a href="#özellikler">Özellikler</a> •
   <a href="#ekran-görüntüleri">Ekran görüntüleri</a> •
+  <a href="#nasıl-yüklenir">İndir</a> •
   <a href="#kaynaktan-derleme">Derleme</a> •
   <a href="#sss">SSS</a>
 </p>
@@ -52,9 +54,39 @@ Bir direnci okumak genelde siteden siteye gezmek demek; her birinin düzeni ve t
   </tr>
 </table>
 
-## Kaynaktan derleme
+## Nasıl yüklenir
 
 **Android 11 (API 30) veya üstü gerekir.** Paket kimliği: `com.lechixy.resiscik`.
+
+<p align="center">
+  <a href="https://github.com/lechixy/Resiscik/releases"><img src="https://img.shields.io/badge/Download-GitHub-181717?style=for-the-badge&amp;logo=github" alt="GitHub Releases'tan indir"></a>
+  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.lechixy.resiscik%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Flechixy%2FResiscik%22%2C%22author%22%3A%22lechixy%22%2C%22name%22%3A%22Resiscik%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22_release%5C%5C%5C%5C.apk%24%5C%22%7D%22%7D"><img src="https://img.shields.io/badge/Add%20to-Obtainium-079AA6?style=for-the-badge" alt="Resiscik'i Obtainium'a ekle"></a>
+</p>
+
+| Kaynak | Yükleme |
+| --- | --- |
+| [GitHub Releases](https://github.com/lechixy/Resiscik/releases) | Yayınlanan bir sürümden APK'yı indirip elle yükle. |
+| [Obtainium](#obtainium-ile-yükle-ve-güncelle) | GitHub'daki release APK'larını yükle ve güncellemeleri Obtainium ile takip et. |
+
+### Obtainium ile yükle ve güncelle
+
+1. Android cihazına [Obtainium](https://obtainium.imranr.dev/) yükle.
+2. Yukarıdaki **Add to Obtainium** rozetine dokun ve içe aktarmayı onayla. Bu ayar kararlı GitHub sürümlerini takip eder ve release APK'sını seçer.
+3. Resiscik'i Obtainium üzerinden yükle; sonraki güncellemeleri de oradan denetle.
+
+Elle eklemek için Obtainium'un **Add App** ekranına `https://github.com/lechixy/Resiscik` yapıştır. APK dosya adı filtresini (düzenli ifade) `_release\.apk$` yap ve ön sürümleri kapalı bırak. Ön sürümleri yalnızca test sürümlerini istiyorsan aç.
+
+Obtainium, GitHub Releases'taki APK'nın aynısını indirir. Ayrı bir mağaza sayfası gerekmez; ayrıntılar için [Obtainium deep-link belgelerine](https://wiki.obtainium.imranr.dev/deep_links/) bak.
+
+### APK'yı GitHub'dan yükle
+
+1. [Releases](https://github.com/lechixy/Resiscik/releases) sayfasını aç ve sürüm notlarını oku.
+2. `resiscik_<sürüm>_release.apk` dosyasını indir. Resiscik'te yerel (native) kod olmadığı için aynı APK her cihazda çalışır.
+3. Dosyayı aç; Android sorarsa o kaynaktan yüklemeye izin ver.
+
+Resiscik, GitHub'da yeni bir sürüm çıktığında bunu uygulama içinde de bildirir.
+
+## Kaynaktan derleme
 
 Projeyi Android Studio'da aç, Gradle eşitlemesini bekle ve `app` yapılandırmasını çalıştır. Ya da bir debug APK derle:
 
