@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 light background; the night and Android 12+ versions follow the system. -->
+    <color name="splash_background">#FFFEF7FF</color>
+    <bool name="splash_light_bars">true</bool>
+</resources>

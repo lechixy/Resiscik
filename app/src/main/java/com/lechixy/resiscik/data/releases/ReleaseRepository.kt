@@ -82,9 +82,7 @@ class ReleaseRepository internal constructor(
     private val now: () -> Long = System::currentTimeMillis,
 ) {
     constructor(context: Context) : this(
-        cache = PreferenceDataStoreFactory.create(
-            corruptionHandler = ReplaceFileCorruptionHandler { emptyPreferences() },
-        ) { File(context.applicationContext.cacheDir, "github-releases.preferences_pb") },
+        cache = releaseCache(context),
         fetchReleases = ::downloadReleases,
     )
 
@@ -143,6 +141,18 @@ class ReleaseRepository internal constructor(
         val RETRY_DELAY = TimeUnit.MINUTES.toMillis(5)
     }
 }
+
+/** DataStore allows only one instance per file in a process, and the ViewModel can be created more than once. */
+@Volatile
+private var releaseCacheInstance: DataStore<Preferences>? = null
+
+private fun releaseCache(context: Context): DataStore<Preferences> =
+    releaseCacheInstance ?: synchronized(ReleaseConfig) {
+        releaseCacheInstance ?: PreferenceDataStoreFactory.create(
+            corruptionHandler = ReplaceFileCorruptionHandler { emptyPreferences() },
+        ) { File(context.applicationContext.cacheDir, "github-releases.preferences_pb") }
+            .also { releaseCacheInstance = it }
+    }
 
 private suspend fun downloadReleases(): List<GitHubRelease> = withContext(Dispatchers.IO) {
     val connection = URL(ReleaseConfig.API_URL).openConnection() as HttpURLConnection

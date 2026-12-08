@@ -23,12 +23,13 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
-import androidx.core.view.WindowCompat.enableEdgeToEdge
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.lifecycleScope
 import com.lechixy.resiscik.data.AppSettings
@@ -57,11 +58,18 @@ class MainActivity : AppCompatActivity() {
     private val historyRepository by lazy { HistoryRepository(this) }
     private val releaseViewModel: ReleaseViewModel by viewModels()
 
+    /** The splash stays until settings are read, so the first frame already has the right theme and band count. */
+    private var settingsLoaded = false
+
     override fun onCreate(savedInstanceState: Bundle?) {
+        val splashScreen = installSplashScreen()
         super.onCreate(savedInstanceState)
+        splashScreen.setKeepOnScreenCondition { !settingsLoaded }
         enableEdgeToEdge()
         syncLanguageWithDataStore()
-        setContent { ResiscikApp(settingsRepository, historyRepository, releaseViewModel) }
+        setContent {
+            ResiscikApp(settingsRepository, historyRepository, releaseViewModel, onReady = { settingsLoaded = true })
+        }
     }
 
     override fun onResume() {
@@ -80,9 +88,15 @@ class MainActivity : AppCompatActivity() {
 }
 
 @Composable
-private fun ResiscikApp(repository: SettingsRepository, history: HistoryRepository, releases: ReleaseViewModel) {
+private fun ResiscikApp(
+    repository: SettingsRepository,
+    history: HistoryRepository,
+    releases: ReleaseViewModel,
+    onReady: () -> Unit,
+) {
     // Null until DataStore answers, so the default band count is known before the first frame.
     val settings: AppSettings = repository.settings.collectAsStateWithLifecycle(null).value ?: return
+    SideEffect(onReady)
 
     CompositionLocalProvider(LocalAppSettings provides settings) {
         ResiscikTheme(theme = settings.theme, dynamicColor = settings.dynamicColor) {

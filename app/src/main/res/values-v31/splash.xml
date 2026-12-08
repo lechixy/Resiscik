@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same tone dynamic color uses for the light background. -->
+    <color name="splash_background">@android:color/system_neutral1_10</color>
+    <bool name="splash_light_bars">true</bool>
+</resources>

@@ -198,6 +198,8 @@ private fun BandChip(
     }
 }
 
+private data class PaletteTarget(val spec: ResistorSpec, val index: Int)
+
 /** Color choices for the selected band. Hidden when nothing is selected. */
 @Composable
 fun BandPalette(
@@ -208,9 +210,11 @@ fun BandPalette(
     modifier: Modifier = Modifier,
 ) {
     AnimatedContent(
-        targetState = selected?.takeIf { it < spec.roles.size },
+        // Each state keeps its own spec: while a band count change animates, the outgoing
+        // palette still points at an index of the old band list.
+        targetState = selected?.takeIf { it < spec.roles.size }?.let { PaletteTarget(spec, it) },
         // Keyed by slot, so switching 4 -> 5 bands with tolerance open doesn't replay the animation.
-        contentKey = { index -> index?.let { bandSlots(spec.bandCount)[it] } },
+        contentKey = { target -> target?.let { bandSlots(it.spec.bandCount)[it.index] } },
         transitionSpec = {
             (fadeIn(tween(220, delayMillis = 60)) + expandVertically(spring(stiffness = Spring.StiffnessMediumLow), Alignment.Top)) togetherWith
                 (fadeOut(tween(120)) + shrinkVertically(spring(stiffness = Spring.StiffnessMediumLow), Alignment.Top)) using
@@ -218,8 +222,8 @@ fun BandPalette(
         },
         modifier = modifier,
         label = "palette",
-    ) { index ->
-        if (index == null) {
+    ) { target ->
+        if (target == null) {
             Text(
                 stringResource(R.string.tap_band_hint),
                 style = MaterialTheme.typography.bodyMedium,
@@ -229,6 +233,9 @@ fun BandPalette(
             )
             return@AnimatedContent
         }
+        // Same slot keeps the same content, so this is the newest spec unless the palette is leaving.
+        val spec = target.spec
+        val index = target.index
         val role = spec.roles[index]
         val current = spec.bands[index]
         Column(Modifier.fillMaxWidth().padding(top = 8.dp)) {
