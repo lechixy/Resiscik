@@ -53,9 +53,10 @@ android {
     buildTypes {
         release {
             signingConfig = signingConfigs.getByName(if (hasReleaseSigning) "release" else "debug")
+            // Whole-app R8. Limiting it with packageScope moved part of kotlin.sequences into
+            // another package and v1.0.0 crashed at launch with IllegalAccessError.
             optimization {
                 enable = true
-                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
             }
         }
     }
