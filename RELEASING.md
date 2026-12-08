@@ -40,14 +40,14 @@ Dosya adı (`lechixy`) ile alias aynı olmak zorunda değildir.
 4. Aynı commit'e sürüm tag'i ekleyip gönderin:
 
 ```powershell
-git tag v1.0
-git push origin v1.0
+git tag v1.0.0
+git push origin v1.0.0
 ```
 
-Tag'in başındaki `v` isteğe bağlıdır. `v1.0`, `v1.0.1` ve `v1.1.0-beta.1` gibi ön sürümler desteklenir.
+Sürümler [Semantic Versioning](https://semver.org/lang/tr/) kullanır: `MAJOR.MINOR.PATCH`. Tag'in başındaki `v` isteğe bağlıdır. `v1.1.0-beta.1` gibi ön sürümler desteklenir.
 Tag'deki sürüm `versionName` ile aynı olmalıdır; aksi halde workflow yayınlamadan durur.
 Tag, uygulama içindeki sürümü veya `versionCode` değerini otomatik değiştirmez.
-Şu anki sürüm `versionName = "1.0"`, tag `v1.0` olmalıdır. Örneğin ikinci sürümde `versionName = "1.0.1"`, `versionCode = 2`, tag `v1.0.1` olabilir.
+Şu anki sürüm `versionName = "1.0.0"`, tag `v1.0.0` olmalıdır. Örneğin ikinci sürümde `versionName = "1.0.1"`, `versionCode = 2`, tag `v1.0.1` olabilir.
 
 Manuel çalıştırmak için **Actions → Build and Release APK → Run workflow** ekranındaki
 `tag` alanına mevcut tag'i yazın. Workflow doğrudan o tag'in kodunu alır;
@@ -59,7 +59,7 @@ GitHub Release'e imzalı release APK'sı ve `sha256sums.txt` eklenir.
 Resiscik'te yerel (native) kod olmadığı için tek bir APK her cihazda çalışır; mimariye göre bölünmez.
 
 ```text
-resiscik_1.0_release.apk
+resiscik_1.0.0_release.apk
 sha256sums.txt
 ```
 

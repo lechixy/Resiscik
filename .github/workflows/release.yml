@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: 'Existing version tag (for example v1.0 or v1.0.0)'
+        description: 'Existing version tag (for example v1.0.0)'
         required: true
         type: string
 
@@ -29,8 +29,8 @@ jobs:
           RAW_TAG: ${{ inputs.tag || github.ref_name }}
         run: |
           set -euo pipefail
-          if [[ ! "$RAW_TAG" =~ ^v?[0-9]+\.[0-9]+(\.[0-9]+)?(-[0-9A-Za-z]+([.-][0-9A-Za-z]+)*)?$ ]]; then
-            echo "::error::Expected a version tag such as v1.0, v1.0.0 or v1.0.0-beta.1."
+          if [[ ! "$RAW_TAG" =~ ^v?[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z]+([.-][0-9A-Za-z]+)*)?$ ]]; then
+            echo "::error::Expected a SemVer tag such as v1.0.0 or v1.0.0-beta.1."
             exit 1
           fi
           echo "tag=$RAW_TAG" >> "$GITHUB_OUTPUT"
